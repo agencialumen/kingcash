@@ -6,8 +6,8 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Tiktok Coins',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  description: 'Criado por Anoxqui',
+  generator: 'Anoxqui',
 }
 
 export default function RootLayout({
